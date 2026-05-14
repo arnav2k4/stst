@@ -1,0 +1,590 @@
+EXPERIMENT-1
+AIM: Design a webpage of your college containing a description of courses, departments, faculties, library, etc. Use href, list tags.
+CODE:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BPIT</title>
+</head>
+<body>
+
+    <center>
+        <h1><font color="red">BPIT</font></h1>
+        <h3><font color="blue">Bhagwan Parshuram Institute of Technology</font></h3>
+        <hr>
+        <img src="https://uploads.onecompiler.io/44brp64vt/44brp64er/BPIT-Banner-2-1024x365.png" width="100%">
+    </center>
+
+    <div>
+        <h2>Courses Offered</h2>
+        <ol type="I">
+            <li>B.Tech</li>
+            <li>M.Tech</li>
+            <li>BBA</li>
+            <li>MBA</li>
+        </ol>
+        <hr>
+    </div>
+
+    <div>
+        <h2>Departments</h2>
+        <ul>
+            <li>★ CSE</li>
+            <li>★ IT</li>
+            <li>★ CSE-DS</li>
+            <li>★ EEE</li>
+            <li>★ ECE</li>
+        </ul>
+        <hr>
+    </div>
+
+    <h2>Faculty Details</h2>
+    <table border="3" cellspacing="4" cellpadding="6">
+        <tr>
+            <th>S.NO</th>
+            <th>Faculty</th>
+            <th>Subject</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Dr. Sharma</td>
+            <td>Data Structures</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Prof. Mehta</td>
+            <td>Mathematics</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Dr. Roy</td>
+            <td>Electronics</td>
+        </tr>
+    </table>
+
+</body>
+</html>
+
+
+
+
+EXPERIMENT-2
+AIM: Design a webpage of your homepage.
+CODE:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gaya - The Spiritual City</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #6a1b9a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Image container for side-by-side layout */
+        .image-row {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .image-row img {
+            width: 48%;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #6a1b9a;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Gaya</h1>
+    <p>The Spiritual City of Bihar</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>About Gaya</h2>
+        <p>
+            Gaya is a historic city in Bihar known for its religious importance. 
+            It is a major pilgrimage site for Hindus and Buddhists and attracts 
+            visitors from all over the world.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Famous Places</h2>
+        <ul>
+            <li>Bodh Gaya</li>
+            <li>Mahabodhi Temple</li>
+            <li>Vishnupad Temple</li>
+            <li>Falgu River</li>
+            <li>Barabar Caves</li>
+        </ul>
+
+        <div class="image-row">
+            <img src="C:\Users\placement\Downloads\great-buddha-statue.jpg" alt="Great Buddha Statue" style="width: 400;">
+            <img src="C:\Users\placement\Downloads\eq5dam.web.480.480.webp" alt="Mahabodhi Temple" style="width: 400;">
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Culture & Significance</h2>
+        <p>
+            Gaya is famous for the Mahabodhi Temple where Lord Buddha attained enlightenment. 
+            It is also known for performing Pind Daan rituals on the banks of the Falgu River.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: tourism@gaya.in</p>
+        <p>Phone: +91 91234 56789</p>
+    </div>
+</div>
+
+<footer>
+    <p>Gaya Tourism</p>
+</footer>
+
+</body>
+</html>
+
+
+
+
+EXPERIMENT-3
+AIM: Two frames (iframe) – video and image.
+CODE:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Video and Image Side by Side</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        iframe, 
+        img {
+            border-radius: 10px;
+            border: none; /* Removes default iframe borders */
+        }
+
+        img {
+            width: 400px;
+            height: 250px; /* Optional: Sets a height matching the video for symmetry */
+            object-fit: cover; /* Ensures the image fits cleanly without stretching */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Video and Image Layout</h1>
+
+    <div class="container">
+        <iframe 
+            width="400" 
+            height="250" 
+            src="https://www.youtube.com/embed/aKzK5QR_0rw"
+            allowfullscreen>
+        </iframe>
+
+        <img 
+            src="https://media.istockphoto.com/id/159371791/photo/taj-mahal-india.jpg?s=2048x2048&w=is&k=20&c=tudY9LuvTvGxOVlYv607o0QCa0O0OcBBctArgfd2qk4=" 
+            alt="Taj Mahal">
+    </div>
+
+</body>
+</html>
+
+
+
+ 
+EXPERIMENT-4
+AIM: External, internal and inline css in college website (exp 1).
+CODE:
+
+Index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BPIT</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Internal CSS -->
+    <style>
+        hr {
+            border: 2px solid gray;
+        }
+        ul {
+            background-color: #e2f0d9;
+            padding: 15px;
+        }
+        ol {
+            background-color: #fff3cd;
+            padding: 15px;
+        }
+        td {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body style="margin:20px;"> <!-- Inline CSS -->
+    <center>
+        <h1 style="color:red;">BPIT</h1> <!-- Inline -->
+        <h3 style="color:blue; font-style:italic;">
+            Bhagwan Parshuram Institute of Technology
+        </h3>
+        <hr>
+        <img src="https://uploads.onecompiler.io/44brp64vt/44brp64er/BPIT-Banner-2-1024x365.png">
+        <hr>
+    </center>
+
+    <h2>Courses Offered</h2>
+    <ol type="I">
+        <li>B.Tech</li>
+        <li>M.Tech</li>
+        <li>BBA</li>
+        <li>MBA</li>
+    </ol>
+    <hr>
+
+    <h2>Departments</h2>
+    <ul>
+        <li>CSE</li>
+        <li>IT</li>
+        <li>CSE-DS</li>
+        <li>EEE</li>
+        <li>ECE</li>
+    </ul>
+    <hr>
+
+    <h2>Faculty Details</h2>
+    <table border="2" cellpadding="6">
+        <tr>
+            <th>S.NO</th>
+            <th>Faculty</th>
+            <th>Subject</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Dr. Sharma</td>
+            <td>Data Structures</td>
+        </tr>
+    </table>
+</body>
+</html>
+
+Style.css
+body {
+    background-color: #f4f9ff;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+table {
+    width: 60%;
+    margin: auto;
+    background-color: white;
+}
+
+th {
+    background-color: lightblue;
+}
+
+
+
+
+EXPERIMENT-5
+AIM: Form.
+CODE:
+
+Index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form onsubmit="return validateForm()">
+        <label>Name:</label><br>
+        <input type="text" id="name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" id="email"><br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="text" id="mobile"><br><br>
+
+        <label>Gender:</label><br>
+        <select id="gender">
+            <option value="">--Select--</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select><br><br>
+
+        <label>Favourite Color:</label><br>
+        <input type="color" id="color"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <br>
+    <label>Combined Information:</label><br>
+    <textarea id="output" rows="6" cols="50" readonly></textarea>
+
+    <script src="new.js"></script>
+</body>
+</html>
+
+New.js
+function validateForm() {
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let mobile = document.getElementById("mobile").value.trim();
+    let gender = document.getElementById("gender").value;
+    let color = document.getElementById("color").value;
+    let errors = [];
+
+    // Validation
+    if (name === "") errors.push("Name is required");
+    if (email === "") errors.push("Email is required");
+    if (mobile === "") {
+        errors.push("Mobile number is required");
+    } else if (!/^\d{10}$/.test(mobile)) {
+        errors.push("Mobile number must be 10 digits");
+    }
+    if (gender === "") errors.push("Gender is required");
+    if (color === "") errors.push("Favourite color is required");
+
+    if (errors.length > 0) {
+        alert(errors.join("\n"));
+        return false; // stop form submission
+    }
+    // Combine information
+    let combinedInfo = 
+    "Name: " + name + "\n" +
+    "Email: " + email + "\n" +
+    "Mobile: " + mobile + "\n" +
+    "Gender: " + gender + "\n" +
+    "Favourite Color: " + color;
+
+    document.getElementById("output").value = combinedInfo;
+    return false; // prevent actual form submission
+}
+
+
+
+
+EXPERIMENT-6
+AIM: PHP script to read data from xml file and print in html file.
+CODE:
+
+Students.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student>
+        <enrollment>1001</enrollment>
+        <name>Rahul Sharma</name>
+        <mobile>9876543210</mobile>
+        <email>rahul1@gmail.com</email>
+        <password>pass1</password>
+    </student>
+    <student>
+        <enrollment>1002</enrollment>
+        <name>Anjali Verma</name>
+        <mobile>9123456780</mobile>
+        <email>anjali2@gmail.com</email>
+        <password>pass2</password>
+    </student>
+    <student>
+        <enrollment>1003</enrollment>
+        <name>Amit Kumar</name>
+        <mobile>9988776655</mobile>
+        <email>amit3@gmail.com</email>
+        <password>pass3</password>
+    </student>
+    <student>
+        <enrollment>1004</enrollment>
+        <name>Neha Singh</name>
+        <mobile>9876501234</mobile>
+        <email>neha4@gmail.com</email>
+        <password>pass4</password>
+    </student>
+    <student>
+        <enrollment>1005</enrollment>
+        <name>Rajesh Yadav</name>
+        <mobile>9123409876</mobile>
+        <email>rajesh5@gmail.com</email>
+        <password>pass5</password>
+    </student>
+    <student>
+        <enrollment>1006</enrollment>
+        <name>Sonia Mehra</name>
+        <mobile>9876598765</mobile>
+        <email>sonia6@gmail.com</email>
+        <password>pass6</password>
+    </student>
+    <student>
+        <enrollment>1007</enrollment>
+        <name>Vikram Patel</name>
+        <mobile>9123498765</mobile>
+        <email>vikram7@gmail.com</email>
+        <password>pass7</password>
+    </student>
+    <student>
+        <enrollment>1008</enrollment>
+        <name>Pooja Rani</name>
+        <mobile>9988771122</mobile>
+        <email>pooja8@gmail.com</email>
+        <password>pass8</password>
+    </student>
+    <student>
+        <enrollment>1009</enrollment>
+        <name>Manish Gupta</name>
+        <mobile>9876541122</mobile>
+        <email>manish9@gmail.com</email>
+        <password>pass9</password>
+    </student>
+    <student>
+        <enrollment>1010</enrollment>
+        <name>Shreya Bose</name>
+        <mobile>9123451100</mobile>
+        <email>shreya10@gmail.com</email>
+        <password>pass10</password>
+    </student>
+    <student>
+        <enrollment>1011</enrollment>
+        <name>Rahul Jain</name>
+        <mobile>9988771133</mobile>
+        <email>rahul11@gmail.com</email>
+        <password>pass11</password>
+    </student>
+    <student>
+        <enrollment>1012</enrollment>
+        <name>Neetu Sharma</name>
+        <mobile>9876541144</mobile>
+        <email>neetu12@gmail.com</email>
+        <password>pass12</password>
+    </student>
+    <student>
+        <enrollment>1013</enrollment>
+        <name>Aditya Singh</name>
+        <mobile>9123451155</mobile>
+        <email>aditya13@gmail.com</email>
+        <password>pass13</password>
+    </student>
+    <student>
+        <enrollment>1014</enrollment>
+        <name>Kavita Reddy</name>
+        <mobile>9988771166</mobile>
+        <email>kavita14@gmail.com</email>
+        <password>pass14</password>
+    </student>
+    <student>
+        <enrollment>1015</enrollment>
+        <name>Siddharth Roy</name>
+        <mobile>9876541177</mobile>
+        <email>siddharth15@gmail.com</email>
+        <password>pass15</password>
+    </student>
+</students>
+
+Students.php
+<?php
+$xml = simplexml_load_file("students.xml") or die("Error: Cannot open students.xml");
+
+echo "<html><head><title>Student Records</title></head><body>";
+echo "<h2>Student Records</h2>";
+echo "<table border='1' cellpadding='10'>";
+echo "<tr>
+        <th>Enrollment</th>
+        <th>Name</th>
+        <th>Mobile</th>
+        <th>Email</th>
+        <th>Password</th>
+      </tr>";
+
+// Loop through each student
+foreach ($xml->student as $student) {
+    echo "<tr>";
+    echo "<td>" . htmlspecialchars($student->enrollment) . "</td>";
+    echo "<td>" . htmlspecialchars($student->name) . "</td>";
+    echo "<td>" . htmlspecialchars($student->mobile) . "</td>";
+    echo "<td>" . htmlspecialchars($student->email) . "</td>";
+    echo "<td>" . htmlspecialchars($student->password) . "</td>";
+    echo "</tr>";
+}
+
+echo "</table></body></html>";
+?>
+
+
+
+
+EXPERIMENT-8
+AIM: PHP code to find odd and even from 0 to 10.
+CODE:
+<?php
+$i = 0;
+for ($i; $i <= 10; $i++) {
+    if ($i % 2 == 0) {
+        echo "$i is Even\n";
+    }
+    else {
+        echo "$i is Odd\n";
+    }
+}
+?>
+
